@@ -14,6 +14,34 @@ fetch("livres.json")
             document.getElementById("liste").innerHTML = ``;
             afficherCarte(livresFiltres);
         });
+
+        document.getElementById("btn-conte").addEventListener("click", () => {
+            const livresFiltres = livres.filter(function (livre) {
+                return livre.genre === "Conte";
+            });
+
+            document.getElementById("liste").innerHTML = ``;
+            afficherCarte(livresFiltres);
+        });
+
+        document.getElementById("btn-aventure").addEventListener("click", () => {
+            const livresFiltres = livres.filter(function (livre) {
+                return livre.genre === "Aventure";
+            });
+
+            document.getElementById("liste").innerHTML = ``;
+            afficherCarte(livresFiltres);
+        });
+
+        document.getElementById("btn-fantastique").addEventListener("click", () => {
+            const livresFiltres = livres.filter(function (livre) {
+                return livre.genre === "Fantastique";
+            });
+
+            document.getElementById("liste").innerHTML = ``;
+            afficherCarte(livresFiltres);
+        });
+
     });
 
 function afficherCarte(livres) {
@@ -26,7 +54,7 @@ function afficherCarte(livres) {
                     <h5 class="card-title">${livre.titre}</h5>
                     <p class="card-text">
                         <strong>Auteur :</strong> ${livre.auteur}<br>
-                        <strong>Année :</strong> ${livre.année}
+                        <strong>Année :</strong> ${livre.annee}
                     </p>
                     </div>
                 </div>
