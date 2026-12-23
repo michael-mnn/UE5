@@ -54,11 +54,11 @@ fetch("ventes.json")
             console.log("pas de la meme longueur");
         }
 
-        document.getElementById("total-ventes").textContent = "totale ventes : "+totalReduce;
-        document.getElementById("total-commandes").textContent = "totale commandes : "+ventes.length;
+        document.getElementById("total-ventes").textContent = "totale ventes : " + totalReduce;
+        document.getElementById("total-commandes").textContent = "totale commandes : " + ventes.length;
 
         new Chart(document.getElementById("graphique-mois"), {
-            type:"bar",
+            type: "bar",
             data: {
                 labels: labelsMois,
                 datasets: [{
